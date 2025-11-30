@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes Marvels | Silver Arrows Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mercedes: '#00A0D1',
+                        mercedesDark: '#002F5D',
+                        mercedesYellow: '#FFD700'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white font-sans">
+    <!-- Navigation -->
+    <nav class="bg-black text-white py-4 px-6 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-feather="star" class="text-mercedesYellow"></i>
+                <span class="text-xl font-bold">MERCEDES-BENZ</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-mercedesYellow transition">About</a>
+                <a href="#models" class="hover:text-mercedesYellow transition">Models</a>
+                <a href="#contact" class="hover:text-mercedesYellow transition">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <i data-feather="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-96 bg-mercedesDark text-white overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="relative z-10 h-full flex items-center justify-center">
+            <div class="text-center px-4">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">THE BEST OR NOTHING</h1>
+                <p class="text-xl md:text-2xl max-w-2xl mx-auto">Experience automotive excellence with Mercedes-Benz</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-6 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-12 text-mercedesDark">About Mercedes-Benz</h2>
+            <div class="bg-gray-100 p-8 rounded-lg shadow-md">
+                <p class="text-lg text-gray-800 mb-6">
+                    Mercedes-Benz is a German global automobile marque and a division of Daimler AG. The brand is known for luxury vehicles, buses, coaches, and trucks. The headquarters is in Stuttgart, Baden-Württemberg. The name first appeared in 1926 under Daimler-Benz.
+                </p>
+                <p class="text-lg text-gray-800">
+                    Mercedes-Benz is one of the most recognized automotive brands worldwide, known for its innovation, quality, and performance. From the iconic Silver Arrows of motorsport to the luxurious S-Class sedans, Mercedes-Benz continues to set benchmarks in the automotive industry.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Models Section -->
+    <section id="models" class="py-16 px-6 bg-gray-50">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-mercedesDark">Our Premium Models</h2>
+            
+            <!-- G-Class -->
+            <div class="flex flex-col md:flex-row items-center mb-20 bg-white rounded-lg overflow-hidden shadow-lg">
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/automotive/1200x630/1" alt="Mercedes G-Class" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-1/2 p-8">
+                    <h3 class="text-2xl font-bold mb-4 text-mercedesDark">G-Class</h3>
+                    <p class="text-gray-700 mb-6">
+                        The Mercedes-Benz G-Class, sometimes called G-Wagen (short for Geländewagen, "terrain vehicle"), is a mid-size four-wheel drive luxury SUV manufactured by Magna Steyr (formerly Steyr-Daimler-Puch) in Austria and sold by Mercedes-Benz.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">4x4</span>
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">Luxury</span>
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">Off-road</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- S500 -->
+            <div class="flex flex-col md:flex-row-reverse items-center mb-20 bg-white rounded-lg overflow-hidden shadow-lg">
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/automotive/1200x630/2" alt="Mercedes S500" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-1/2 p-8">
+                    <h3 class="text-2xl font-bold mb-4 text-mercedesDark">S500</h3>
+                    <p class="text-gray-700 mb-6">
+                        The Mercedes-Benz S-Class, formerly known as Sonderklasse (German for "special class"), is a series of full-size luxury sedans, limousines and armored sedans produced by the German automaker Mercedes-Benz.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">Luxury</span>
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">Executive</span>
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">V8</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AMG GT -->
+            <div class="flex flex-col md:flex-row items-center mb-20 bg-white rounded-lg overflow-hidden shadow-lg">
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/automotive/1200x630/3" alt="Mercedes AMG GT" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-1/2 p-8">
+                    <h3 class="text-2xl font-bold mb-4 text-mercedesDark">AMG GT</h3>
+                    <p class="text-gray-700 mb-6">
+                        The Mercedes-AMG GT is a sports car produced in coupé and roadster bodystyles by German automobile manufacturer Mercedes-AMG. The car was introduced on 9 September 2014 and was officially unveiled to the public in October 2014 at the Paris Motor Show.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">Sports</span>
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">Performance</span>
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">V8</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EQC -->
+            <div class="flex flex-col md:flex-row-reverse items-center bg-white rounded-lg overflow-hidden shadow-lg">
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/automotive/1200x630/4" alt="Mercedes EQC" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-1/2 p-8">
+                    <h3 class="text-2xl font-bold mb-4 text-mercedesDark">EQC</h3>
+                    <p class="text-gray-700 mb-6">
+                        The Mercedes-Benz EQC is a battery electric mid-size luxury crossover SUV produced by Mercedes-Benz under the Mercedes-EQ sub-brand. It was unveiled on 4 September 2018 at the 2018 Paris Motor Show and was the first model under the EQ brand.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">Electric</span>
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">SUV</span>
+                        <span class="bg-mercedes text-white px-3 py-1 rounded-full text-sm">Eco</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-black text-white py-12 px-6">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="star" class="text-mercedesYellow"></i>
+                        <span class="text-xl font-bold">MERCEDES-BENZ</span>
+                    </div>
+                    <p class="text-gray-400">The future of automotive excellence</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="youtube"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">© 2023 Mercedes-Benz. All rights reserved.</p>
+                <p class="text-mercedesYellow mt-2">Created by ALIKARDAN</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
